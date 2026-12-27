@@ -260,6 +260,30 @@ basata su socializzazione, rispetto reciproco.</p>
                 </div>
             </div>
            </section>
+           <div class="container">
+             <img src="./imgs/festa-natale-2026-1280.jpg"
+                  srcset="./imgs/festa-natale-2026-640.jpg 640w, ./imgs/festa-natale-2026-1280.jpg 1280w"
+                  sizes="(max-width: 1220px) calc(100vw - 30px), 1190px"
+                  width="1280" height="960" loading="lazy"
+                  alt="Foto di gruppo delle squadre e dello staff di Basket 2000 Turate alla Festa di Natale 2026">
+           </div>
+           <section class="container" aria-labelledby="abbigliamento">
+             <div class="club-merch">
+               <img src="./imgs/abbigliamento-societa.jpeg" width="1122" height="1402" loading="lazy"
+                    alt="Locandina con felpa e T-shirt di Basket 2000 Turate">
+               <div>
+                 <h2 id="abbigliamento">Felpe e T-shirt della società</h2>
+                 <p>Felpa <strong>30 €</strong> · T-shirt <strong>15 €</strong></p>
+                 <p>Disponibili in verde e grigio scuro, con taglie Junior e Adulto.</p>
+                 <p>Pagamento e ritiro in palestra.</p>
+                 <div class="club-merch-actions">
+                   <a class="sociale-btn" href="https://forms.gle/groDKYRgyMEBNXzg9">Invia il preordine</a>
+                   <a href="./imgs/guida-taglie-societa.jpeg" target="_blank" rel="noopener">Vedi la guida alle taglie (si apre in una nuova scheda)</a>
+                   <a href="./privacy.html#preordini">Privacy del preordine</a>
+                 </div>
+               </div>
+             </div>
+           </section>
            <!--____________________________________sezione news____________________________________-->
            <!--____________________________________sezione news / facebook____________________________________-->
            <!--____________________________________sezione news / facebook iframe____________________________________-->
@@ -268,8 +292,11 @@ basata su socializzazione, rispetto reciproco.</p>
     <h2 class="title-facebook">Seguici su Facebook</h2>
 
     <div class="fb-wrapper">
-      <iframe
-        src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fbasket2000turate&tabs=timeline&width=500&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
+      <p data-facebook-placeholder>Il riquadro Facebook è disattivato.
+        <button type="button" data-cookie-settings hidden>Preferenze cookie</button>
+      </p>
+      <iframe hidden title="Notizie di Basket 2000 Turate su Facebook"
+        data-facebook-src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fbasket2000turate&tabs=timeline&width=500&height=500&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
         width="500" height="500"
         style="border:none;overflow:hidden;max-width:100%"
         scrolling="no" frameborder="0"
@@ -351,10 +378,15 @@ basata su socializzazione, rispetto reciproco.</p>
 </div>
 
        </div>
+    <div class="privacy-links">
+        <a href="./privacy.html">Privacy e cookie</a>
+        <button type="button" data-cookie-settings hidden>Preferenze cookie</button>
+    </div>
            </footer>
            
         <script defer src="./mobile-menu/mobile-menu.js"></script>
     <script defer src="./js/christmas.js?v=1"></script>
     
+<script defer src="./js/cookie-preferences.js"></script>
 </body>
 </html>
